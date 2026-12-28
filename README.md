@@ -1,4 +1,4 @@
-# Mars Rover Kata
+# Mars Rover
 
 A small educational Java command-line exercise that simulates rovers moving on a rectangular grid. This is a standalone programming exercise, not software from or affiliated with NASA.
 
